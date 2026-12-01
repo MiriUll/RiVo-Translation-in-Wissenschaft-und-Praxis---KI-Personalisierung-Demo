@@ -4,7 +4,7 @@ import streamlit as st
 
 MODEL_NAME = "LiquidAI/LFM3-1.7B"
 
-@st.cache_resource(show_spinner="Lade die KI …")
+@st.cache_resource(show_spinner="Lade die KI … (Das kann ein bisschen dauern, bitte warte)")
 def load_generator():
     return pipeline(
         "text-generation",
@@ -40,7 +40,7 @@ def extract_answer(generated):
     st.stop()
 
 
-def generate(prompt, temperature, max_new_tokens):
+def generate_local(prompt, temperature, max_new_tokens):
     generator = load_generator()
     messages = [{"role": "user", "content": prompt}]
     output = generator(

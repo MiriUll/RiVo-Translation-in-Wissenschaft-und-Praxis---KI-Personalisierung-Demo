@@ -7,6 +7,7 @@ import html
 import streamlit as st
 from personalized_prompt import *
 from api_provider import *
+from lfm_local import generate_local
 
 # --------------------------------------------------------------------------- UI
 st.set_page_config(page_title="LLM Text Personalisierung", layout="wide")
@@ -49,9 +50,16 @@ with st.sidebar:
 # --- Main area: input text, prompt, output ---
 col_in, col_out = st.columns(2)
 
-with col_in:
-    st.subheader("API Key")
-    api_key = st.text_input("Erstelle dir einen Account unter [https://console.groq.com/keys](https://console.groq.com/keys) und füge den API Key hier ein. ",  type="password")
+with (col_in):
+    local = st.toggle("Lokal ohne API arbeiten (Die Ergebnisse sind vermutlich schlechter, aber dafür brauchst du keinen API Key).", value=False)
+
+    if not local:
+        st.subheader("API Key")
+        api_key = st.text_input("Erstelle dir einen Account unter [https://console.groq.com/keys](https://console.groq.com/keys) und füge den API Key hier ein. ",  type="password")
+
+    def generate(prompt, max_new_tokens):
+        return generate_local(prompt, 0.1, max_new_tokens) if local else generate_api(prompt, 0.0, max_new_tokens, api_key)
+
     st.subheader("Eingabetext")
     source = st.selectbox("Text source", [OWN_TEXT, *EXAMPLE_TEXTS], index=1)
     if source == OWN_TEXT:
@@ -71,7 +79,7 @@ with col_out:
     st.subheader("Vom Modell vereinfachter Text")
     if st.button("Generate", type="primary", disabled=not input_text.strip()):
         with st.spinner("Generiert den Text …"):
-            new_result = generate(prompt, 0.0, 2048, api_key=api_key)
+            new_result = generate(prompt, 2048)
         # Move the previous output into the history (newest first)
         if "result" in st.session_state:
             st.session_state.setdefault("history", []).insert(
@@ -86,7 +94,7 @@ with col_out:
         st.session_state["result_prompt"] = prompt
         profile = [background_choice, interest_choice, *difficulty_choices, goal_choice, gender_choice]
         profile = [p for p in profile if p not in ("Keiner", "Keine Angabe", "keine Angabe")]
-        st.session_state["result_label"] = " · ".join([strategy, *profile])
+        st.session_state["result_label"] = " · ".join(["Lokal generiert" if local else "API", strategy, *profile])
 
     if "result" in st.session_state:
         st.markdown(st.session_state["result"])

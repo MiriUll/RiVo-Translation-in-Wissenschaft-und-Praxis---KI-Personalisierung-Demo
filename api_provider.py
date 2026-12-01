@@ -8,7 +8,7 @@ def load_client(api_key):
     )
     return client
 
-def generate(prompt, temperature, max_new_tokens, api_key):
+def generate_api(prompt, temperature, max_new_tokens, api_key):
     cli = load_client(api_key)
 
     chat_completion = cli.chat.completions.create(

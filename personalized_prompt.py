@@ -10,7 +10,7 @@ OWN_TEXT = "Eigener Text"
 STRATEGIES = {
     "Einfache Sprache": "Vereinfache den folgenden Text in Einfache Sprache.",
     "Leichte Sprache": "Vereinfache den folgenden Text in Leichte Sprache für Menschen mit Lernbehinderungen.",
-    "Kind": "Schreibe den folgenden Text für ein 5-jähriges Kind um.",
+    "Kind": "Schreibe den folgenden Text für ein 5-jähriges Kind um. Folge dabei dem Stil von GEOlino.",
     "Anderes": None,  # instruction is entered by the user
 }
 
