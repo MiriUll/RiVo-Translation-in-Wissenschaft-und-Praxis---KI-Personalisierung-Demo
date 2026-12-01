@@ -1,8 +1,9 @@
 EXAMPLE_TEXTS = {
-    "Beispiel 1 – Nachrichten": "Sport und Bewegung gehören für viele Kinder und Jugendliche nicht mehr zum Alltag. Nur 14 Prozent bewegen sich laut WHO täglich für eine Stunde mäßig bis intensiv. Auch in Deutschland gibt es viele Bewegungsmuffel. ",
-    "Beispiel 2 – Wikipedia": "Lego Creator ist ein Lego-Computerspiel aus dem Jahr 1998. Das Spiel wurde von Superscape entwickelt und legt den Fokus darauf, Szenerien aus Legosteinen und Minifiguren zu bauen.",
-    "Beispiel 3 – Gesundheitsinformationen": "Die echte Grippe ist eine ernstzunehmende Infektionskrankheit. Besonders bei älteren Menschen kann sie einen schweren Verlauf nehmen und sogar tödlich enden. Deshalb raten Fachleute allen Risikogruppen zur Grippeimpfung.",
-    "Beispiel 4 – Hitzewarnung": "Der Deutsche Wetterdienst warnt für Mittwoch vor extremer Hitze mit Temperaturen bis 38 Grad. Ältere Menschen, Kleinkinder und Menschen mit Herz-Kreislauf-Erkrankungen sollten körperliche Anstrengung vermeiden, ausreichend trinken und sich tagsüber in kühlen Räumen aufhalten. Arbeitgeber können bei Temperaturen über 35 Grad in Innenräumen zusätzliche Pausen anordnen.",
+    "Beispiel 1 - DB Bauarbeiten": "Mobilitätseingeschränkten Reisenden empfiehlt die DB, für einen barrierefreien Zugang zur S-Bahn auf die Stationen Pasing und Hirschgarten auszuweichen, die mit dem ÖPNV erreichbar sind. So verbinden die Buslinien 130 und 157 die Stationen Laim und Pasing direkt miteinander.",
+    "Beispiel 2 – Nachrichten": "Sport und Bewegung gehören für viele Kinder und Jugendliche nicht mehr zum Alltag. Nur 14 Prozent bewegen sich laut WHO täglich für eine Stunde mäßig bis intensiv. Auch in Deutschland gibt es viele Bewegungsmuffel. ",
+    "Beispiel 3 – Wikipedia": "Lego Creator ist ein Lego-Computerspiel aus dem Jahr 1998. Das Spiel wurde von Superscape entwickelt und legt den Fokus darauf, Szenerien aus Legosteinen und Minifiguren zu bauen.",
+    "Beispiel 4 – Gesundheitsinformationen": "Die echte Grippe ist eine ernstzunehmende Infektionskrankheit. Besonders bei älteren Menschen kann sie einen schweren Verlauf nehmen und sogar tödlich enden. Deshalb raten Fachleute allen Risikogruppen zur Grippeimpfung.",
+    "Beispiel 5 – Hitzewarnung": "Der Deutsche Wetterdienst warnt für Mittwoch vor extremer Hitze mit Temperaturen bis 38 Grad. Ältere Menschen, Kleinkinder und Menschen mit Herz-Kreislauf-Erkrankungen sollten körperliche Anstrengung vermeiden, ausreichend trinken und sich tagsüber in kühlen Räumen aufhalten. Arbeitgeber können bei Temperaturen über 35 Grad in Innenräumen zusätzliche Pausen anordnen.",
 }
 
 OWN_TEXT = "Eigener Text"
