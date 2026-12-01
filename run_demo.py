@@ -51,7 +51,8 @@ with st.sidebar:
 col_in, col_out = st.columns(2)
 
 with (col_in):
-    local = st.toggle("Lokal ohne API arbeiten (Die Ergebnisse sind vermutlich schlechter, aber dafür brauchst du keinen API Key).", value=False)
+    #local = st.toggle("Lokal ohne API arbeiten (Die Ergebnisse sind vermutlich schlechter, aber dafür brauchst du keinen API Key).", value=False)
+    local = False
 
     if not local:
         st.subheader("API Key")
